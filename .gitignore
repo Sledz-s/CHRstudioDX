@@ -1,0 +1,5 @@
+/target/
+*.chr
+*.nes
+*.bin
+*.png

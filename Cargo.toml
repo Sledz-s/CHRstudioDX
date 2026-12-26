@@ -1,0 +1,20 @@
+[package]
+name = "chrstudiodx"
+version = "1.0.1"
+edition = "2024"
+rust-version = "1.95"
+description = "Portable binary tile graphics editor for retro consoles"
+readme = "README.md"
+license = "MIT"
+keywords = ["pixel-art", "nes", "retro", "tile-editor", "graphics"]
+categories = ["graphics", "multimedia::images"]
+
+[dependencies]
+eframe = { version = "0.38.1", default-features = false, features = ["default_fonts", "glow", "wayland", "x11", "accesskit", "clipboard", "system_fonts"] }
+rfd = "0.15"
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
